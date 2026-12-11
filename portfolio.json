@@ -1,0 +1,15 @@
+{
+  "liveUrl": "https://azrinfreeman.github.io/mathracing-demo/",
+  "category": "edtech",
+  "stack": [
+    "TypeScript",
+    "Phaser 4",
+    "Vite PWA",
+    "IndexedDB",
+    "Capacitor Android",
+    "Vitest + Playwright"
+  ],
+  "tagline": "Offline-first KSSR maths racing game for 2-5 pupils on one touchscreen — picture-count questions, seeded fairness, and teacher evidence that never leaves the device.",
+  "problem": "Year 1-2 maths fluency practice in Malaysian classrooms usually means worksheets, or apps that need internet, accounts and a device per child — yet schools often share one touchscreen and may be offline.",
+  "solution": "MathRacing is an offline-first PWA (also packaged as an Android APK). Pupils race side-by-side on one touch screen, each answering picture-count questions aligned to KSSR Year 1-2 on their own panel, while cars cruise fairly with exact tie-breaks and gentle hints appear privately. Teachers get per-skill evidence stored only on the device, exportable as CSV."
+}
