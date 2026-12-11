@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b1d3a" />
+    <meta
+      name="description"
+      content="MathRacing - lumba matematik luar talian untuk Tahun 1 dan Tahun 2."
+    />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <title>MathRacing</title>
+    <!-- Honour a saved "reduce motion" choice from the first paint, before app JS runs and would
+         otherwise pop the brand then freeze it. Key must match SettingsStore.KEY in src/storage/settings.ts. -->
+    <script>
+      try {
+        var mrSettings = JSON.parse(localStorage.getItem('mathracing.settings.v1') || 'null');
+        if (mrSettings && mrSettings.reducedMotion === true)
+          document.documentElement.classList.add('splash-still');
+      } catch (e) {}
+    </script>
+    <!-- Launch splash: inline so it shows before any script loads (src/app/screens/SplashScreen.ts). -->
+    <style>.splash{z-index:1000;color:#fff;cursor:pointer;background:linear-gradient(#0ea5e9 0%,#38bdf8 38%,#0b1d3a 38.2%,#12305f 100%);grid-template-rows:1fr auto auto;place-items:center;font-family:system-ui,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;transition:opacity .35s;display:grid;position:fixed;inset:0;overflow:hidden}.splash-out{opacity:0;pointer-events:none}.splash-brand{text-align:center;align-self:center;justify-items:center;gap:.4rem;padding-top:4vh;animation:.7s cubic-bezier(.2,1.4,.4,1) both splash-pop;display:grid}.splash-logo{border-radius:22%;width:clamp(88px,18vmin,200px);height:auto;box-shadow:0 14px 40px #00000073}.splash-title{letter-spacing:.02em;text-shadow:0 6px #0b1d3a,0 10px 30px #0006;margin:.3em 0 0;font-size:clamp(40px,9vmin,120px);font-weight:900}.splash-tagline{opacity:.95;margin:0;font-size:clamp(18px,3vmin,36px);font-weight:700}.splash-road{background:repeating-linear-gradient(90deg,#f97316 0 26px,#fff 26px 52px) top/100% 14px no-repeat,linear-gradient(#475569,#334155);width:100%;height:clamp(90px,20vmin,220px);position:relative}.splash-road:before{content:"";opacity:.6;background:repeating-linear-gradient(90deg,#f8fafc 0 48px,#0000 48px 96px);height:6px;margin-top:-3px;position:absolute;top:50%;left:0;right:0}.splash-car{width:clamp(80px,16vmin,180px);height:calc(clamp(80px,16vmin,180px)/1.14943);position:absolute;left:0;transform:translate(-120%)}.splash-car svg{width:100%;height:100%;display:block}.splash-car-1{top:2%}.splash-car-2{top:40%}.splash-car-3{top:20%}.splash-live .splash-car-1{animation:2.6s cubic-bezier(.5,0,.3,1) .1s infinite splash-drive!important}.splash-live .splash-car-2{animation:2.6s cubic-bezier(.5,0,.3,1) .5s infinite splash-drive!important}.splash-live .splash-car-3{animation:2.6s cubic-bezier(.5,0,.3,1) .9s infinite splash-drive!important}.splash.splash-still .splash-car,.splash.splash-still .splash-brand,html.splash-still .splash .splash-car,html.splash-still .splash .splash-brand{animation:none!important}.splash.splash-still .splash-car,html.splash-still .splash .splash-car{transform:none}.splash.splash-still .splash-car-1,html.splash-still .splash .splash-car-1{left:20%}.splash.splash-still .splash-car-2,html.splash-still .splash .splash-car-2{left:45%}.splash.splash-still .splash-car-3,html.splash-still .splash .splash-car-3{left:70%}.splash-status{opacity:.85;margin:0;padding:2.5vh 1rem 4vh;font-size:clamp(16px,2.4vmin,26px);font-weight:700}@keyframes splash-drive{0%{transform:translate(-120%)}to{transform:translate(105vw)}}@keyframes splash-pop{0%{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}</style>
+    <script type="module" crossorigin src="./assets/index-Clgtcv3a.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CSk3nthY.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="splash" class="splash" role="status" aria-live="polite">
+      <div class="splash-brand">
+        <img class="splash-logo" src="./icons/icon.svg" alt="" width="200" height="200" />
+        <h1 class="splash-title">MathRacing</h1>
+        <p class="splash-tagline" data-splash-tagline>Lumba matematik untuk Tahun 1 dan Tahun 2</p>
+      </div>
+      <div class="splash-road" aria-hidden="true">
+        <span class="splash-car splash-car-1"></span>
+        <span class="splash-car splash-car-2"></span>
+        <span class="splash-car splash-car-3"></span>
+      </div>
+      <p class="splash-status" data-splash-status>Memuatkan...</p>
+    </div>
+    <div id="app"></div>
+    <noscript>
+      <style>.splash{display:none}</style>
+      MathRacing memerlukan JavaScript. / MathRacing needs JavaScript.
+    </noscript>
+  </body>
+</html>
